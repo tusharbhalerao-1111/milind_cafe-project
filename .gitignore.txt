@@ -1,0 +1,7 @@
+# Ignore sensitive files
+db.php
+.env
+*.sql.bak
+backup_*.sql
+.DS_Store
+Thumbs.db
